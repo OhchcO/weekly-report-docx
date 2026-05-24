@@ -1,0 +1,6 @@
+interface:
+  display_name: "Weekly Report DOCX"
+  short_description: "润色中文周报并按固定模板生成 DOCX 文件"
+  default_prompt: "Use $weekly-report-docx to polish my weekly work notes and generate a DOCX report from the saved template."
+policy:
+  allow_implicit_invocation: true
